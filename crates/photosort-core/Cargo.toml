@@ -10,7 +10,7 @@ blake3 = "1.5"
 chrono = { version = "0.4", features = ["serde"] }
 directories = "6.0"
 filetime = "0.2"
-kamadak-exif = "0.5"
+kamadak-exif = "0.6"
 rayon = "1.10"
 rusqlite = { version = "0.43", features = ["bundled"] }
 serde = { version = "1.0", features = ["derive"] }

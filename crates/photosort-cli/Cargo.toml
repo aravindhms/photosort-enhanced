@@ -1,0 +1,20 @@
+[package]
+name = "photosort-cli"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "photosort"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0"
+clap = { version = "4.5", features = ["derive"] }
+indicatif = "0.17"
+photosort-core = { path = "../photosort-core" }
+serde_json = "1.0"
+
+[dev-dependencies]
+tempfile = "3.14"

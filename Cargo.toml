@@ -1,0 +1,16 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/photosort-core",
+    "crates/photosort-cli",
+    "src-tauri",
+]
+
+[workspace.package]
+version = "3.0.0"
+edition = "2021"
+authors = ["Aravindh"]
+license = "MIT"
+repository = "https://github.com/aravindhms/photosort-enhanced"
+homepage = "https://github.com/aravindhms/photosort-enhanced"
+description = "Fast, BLAKE3-verified cross-platform local photo & media organizer (Desktop + CLI)"

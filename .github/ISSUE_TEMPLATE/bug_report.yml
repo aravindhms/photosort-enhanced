@@ -1,0 +1,42 @@
+name: Bug Report
+description: Report a bug, data-safety edge case, or UI issue in PhotoSort
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting an issue! Please avoid including sensitive personal file paths if not needed.
+  - type: input
+    id: version
+    attributes:
+      label: PhotoSort Version
+      placeholder: e.g. 3.0.0 (Desktop or CLI)
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - Windows 11 / 10
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Source layout / file formats used...
+        2. Selected structure / policy...
+        3. Output or error message...
+    validations:
+      required: true

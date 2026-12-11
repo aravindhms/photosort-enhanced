@@ -1,0 +1,19 @@
+# Dependencies & build artifacts
+node_modules/
+dist/
+target/
+src-tauri/target/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/*
+!.vscode/extensions.json
+
+# Local env / logs / test outputs
+*.log
+*.db
+*.sqlite
+scratch/

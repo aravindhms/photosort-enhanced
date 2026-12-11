@@ -8,7 +8,7 @@ license.workspace = true
 [dependencies]
 blake3 = "1.5"
 chrono = { version = "0.4", features = ["serde"] }
-directories = "5.0"
+directories = "6.0"
 filetime = "0.2"
 kamadak-exif = "0.5"
 rayon = "1.10"
